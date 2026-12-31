@@ -21,8 +21,8 @@ SVG and JavaScript animations make a WebView drop frames and stutter while scrol
 ## Try it in 30 seconds
 
 ```bash
-npm install @capgo/capacitor-native-lottie @capgo/capacitor-native-surface
-npx cap sync
+bun add @capgo/capacitor-native-lottie
+bunx cap sync
 ```
 
 ```ts
@@ -99,9 +99,11 @@ Running complex vector animations, confetti particles, or Lottie JSON scenes ins
 ## Install
 
 ```bash
-bun add @capgo/capacitor-native-lottie @capgo/capacitor-native-surface
+bun add @capgo/capacitor-native-lottie
 bunx cap sync
 ```
+
+Native Surface comes with it: `cap sync` adds its native code on iOS and Android. Nothing else to install or configure, no Podfile edits.
 
 ## Usage
 
