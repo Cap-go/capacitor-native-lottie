@@ -4,7 +4,7 @@
 <p align="center"><b>Lottie, confetti, and vector animations rendered natively, off the WebView main thread, inside a transparent HTML <code>&lt;canvas&gt;</code>.</b></p>
 
 <p align="center"><img src="https://raw.githubusercontent.com/Cap-go/capacitor-native-lottie/main/assets/hero.png" alt="Native confetti burst with a star over a striped background" width="720" /></p>
-<p align="center"><sub>Captured from the plugin's browser preview, drawn over a striped HTML background to show the transparency. On iOS and Android the same API renders natively.</sub></p>
+<p align="center"><sub>Browser preview over a striped page, to show the transparency. iOS and Android render it natively.</sub></p>
 
 SVG and JavaScript animations make a WebView drop frames and stutter while scrolling. **Native Lottie renders the animation in native code**, away from the WebView's main thread, and streams it into a canvas, so your page stays smooth while the animation plays.
 
