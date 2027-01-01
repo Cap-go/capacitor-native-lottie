@@ -22,6 +22,6 @@ class NativeLottie {
     fun getPluginVersion(): String = PLUGIN_VERSION
 
     companion object {
-        const val PLUGIN_VERSION = "9.0.0"
+        const val PLUGIN_VERSION = "9.0.2"
     }
 }

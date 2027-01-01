@@ -1,6 +1,6 @@
 {
   "name": "@capgo/capacitor-native-lottie",
-  "version": "9.0.1",
+  "version": "9.0.2",
   "description": "Capacitor plugin for native GPU-accelerated vector, Lottie JSON, and particle animations in DOM canvas with stacked RGB+Alpha transparency.",
   "main": "dist/plugin.cjs.js",
   "module": "dist/esm/index.js",

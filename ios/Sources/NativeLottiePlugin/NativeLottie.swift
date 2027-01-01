@@ -31,7 +31,7 @@ public enum LottiePreset: String, CaseIterable, Sendable {
 }
 
 @objc public class NativeLottie: NSObject {
-    public static let pluginVersion = "9.0.0"
+    public static let pluginVersion = "9.0.2"
 
     @objc public func getPluginVersion() -> String {
         return Self.pluginVersion
