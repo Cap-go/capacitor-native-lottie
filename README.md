@@ -1,5 +1,44 @@
 # @capgo/capacitor-native-lottie
 
+<!-- native-surface-hero -->
+<p align="center"><b>Lottie, confetti, and vector animations rendered natively, off the WebView main thread, inside a transparent HTML <code>&lt;canvas&gt;</code>.</b></p>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Cap-go/capacitor-native-lottie/main/assets/hero.png" alt="Native confetti burst with a star over a striped background" width="720" /></p>
+<p align="center"><sub>Browser preview over a striped page, to show the transparency. iOS and Android render it natively.</sub></p>
+
+SVG and JavaScript animations make a WebView drop frames and stutter while scrolling. **Native Lottie renders the animation in native code**, away from the WebView's main thread, and streams it into a canvas, so your page stays smooth while the animation plays.
+
+## Why it's special
+
+- **It is just a `<canvas>`.** Rounded corners, `z-index`, CSS transforms, scrolling, and HTML modals on top all work, because the native frames land in a normal DOM element. No native view floating over your WebView, no transparent-WebView hacks.
+- **Real transparency.** Frames carry an alpha channel, so content floats over your own HTML, gradients, and photos.
+- **Touch goes back to native.** Drag, tap, and pinch on the canvas are sent to the native renderer in real time.
+- **Runs in the browser too.** The same API has a WebGL / Canvas2D preview, so you can build and test the UI on desktop before opening Xcode or Android Studio.
+- **Five ready presets:** `confetti-burst`, `pulse-loader`, `success-check`, `orbital-rings`, `waveform-eq`.
+- **Your own Lottie JSON.** Shape and transform keyframe layers are supported.
+- **Interactive.** Tap to burst particles, drag to scrub the timeline.
+
+## Try it in 30 seconds
+
+```bash
+bun add @capgo/capacitor-native-lottie
+bunx cap sync
+```
+
+```ts
+import { defineNativeLottieElement } from '@capgo/capacitor-native-lottie';
+defineNativeLottieElement();
+```
+
+```html
+<native-lottie-canvas preset="confetti-burst" alpha></native-lottie-canvas>
+```
+
+[Documentation](https://capgo.app/docs/plugins/native-lottie/) · [All Native Surface libraries](https://capgo.app/libraries/) · [Demo app with every library](https://github.com/Cap-go/capacitor-native-surface/tree/main/example-app)
+
+<p align="center"><sub>Part of the <b>Native Surface</b> family: <a href="https://github.com/Cap-go/capacitor-native-surface">surface</a> · <a href="https://github.com/Cap-go/capacitor-native-shader">shader</a> · <a href="https://github.com/Cap-go/capacitor-native-3d">3d</a> · <a href="https://github.com/Cap-go/capacitor-native-charts">charts</a> · <a href="https://github.com/Cap-go/capacitor-native-popup">popup</a> · <a href="https://github.com/Cap-go/capacitor-native-lottie">lottie</a> · <a href="https://capgo.app/libraries/">all libraries</a></sub></p>
+<!-- /native-surface-hero -->
+
 <a href="https://capgo.app/?ref=plugin_native_lottie"><img src="https://capgo.app/readme-banner.svg?repo=Cap-go/capacitor-native-lottie" alt="Capgo - Build Capacitor apps with AI, ship updates instantly" /></a>
 
 <div align="center">
@@ -60,9 +99,11 @@ Running complex vector animations, confetti particles, or Lottie JSON scenes ins
 ## Install
 
 ```bash
-bun add @capgo/capacitor-native-lottie @capgo/capacitor-native-surface
+bun add @capgo/capacitor-native-lottie
 bunx cap sync
 ```
+
+Native Surface comes with it: `cap sync` adds its native code on iOS and Android. Nothing else to install or configure.
 
 ## Usage
 
